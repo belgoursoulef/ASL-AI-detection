@@ -10,3 +10,4 @@ The model has been converted to **TensorFlow.js** so it can run directly in a we
 - Live prediction from webcam
 - Can be hosted online using **GitHub Pages** with TensorFlow.js
 - Uses lightweight landmark-based AI for fast, real-time performance
+
